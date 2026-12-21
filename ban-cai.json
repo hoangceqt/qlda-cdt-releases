@@ -1,0 +1,16 @@
+{
+    "phienBan":  "0.1.0",
+    "ngayPhatHanh":  "2026-12-21",
+    "phienBanToiThieu":  "",
+    "tepCai":  "https://github.com/hoangceqt/qlda-cdt-releases/releases/download/v0.1.0/QLDA-CDT-0.1.0.exe",
+    "kichThuoc":  2634301,
+    "sha256":  "ef157231b52f24803672efba02241dbad513d4fb229b05ac4c45728d26f3831b",
+    "ghiChu":  "Bản thử đầu tiên của Đợt 0: ba hàm QLDA.DOCSO, QLDA.SO, QLDA.NGAY, ribbon, giấy phép, tự cập nhật. Chưa có các lệnh lập hồ sơ (làm từ Đợt 1).",
+    "dinhDangTep":  [
+                        "1.0"
+                    ],
+    "noiDung":  [
+
+                ],
+    "commit":  "a362ad398d53aaa5c2143ca667aa2fe1671c5f84"
+}
