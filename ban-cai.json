@@ -1,16 +1,26 @@
 {
-    "phienBan":  "0.1.1",
-    "ngayPhatHanh":  "2026-12-21",
+    "phienBan":  "0.2.1",
+    "ngayPhatHanh":  "2026-12-25",
     "phienBanToiThieu":  "",
-    "tepCai":  "https://github.com/hoangceqt/qlda-cdt-releases/releases/download/v0.1.1/QLDA-CDT-0.1.1.exe",
-    "kichThuoc":  2633927,
-    "sha256":  "571aaa2171e1f941b595290efd9ac7ca878d004e9025cd429f8589f1dfcaaadf",
-    "ghiChu":  "Bản thử tự cập nhật của Đợt 0. Không đổi tính năng so với 0.1.0.",
+    "tepCai":  "https://github.com/hoangceqt/qlda-cdt-releases/releases/download/v0.2.1/QLDA-CDT-0.2.1.exe",
+    "kichThuoc":  5977619,
+    "sha256":  "fb1091825bac582755375908915f309f01621ef3daaa9ff47b33b5af2e9a2b54",
+    "ghiChu":  "- Lập hết hồ sơ rồi xin số một lần: chỗ số để trống, có số thì gõ hoặc dán cả loạt, phần mềm điền vào mọi văn bản.\n- Đổi ký hiệu đứng sau số văn bản một lần cho mọi loại văn bản.\n- Gõ nhầm số, ngày thì sửa ngay ở Ghi số, ngày.\n- Bảng nhập mở ra là gõ tay được; có sẵn bảng Word, Excel thì dán.\n- Hướng dẫn mới có hình: bấm Trợ giúp, chọn Hướng dẫn sử dụng.\n- Sửa lỗi có thể làm Excel tắt đột ngột khi mở hộp Tạo dự án mới, và các lỗi nhỏ khác.\n\nDự án đang làm mở bình thường, văn bản đã có số giữ nguyên.",
     "dinhDangTep":  [
-                        "1.0"
+                        "1.0",
+                        "1.1"
                     ],
     "noiDung":  [
-
+                    {
+                        "ma":  "noidung",
+                        "phienBan":  "2026.12.2",
+                        "ngay":  "2026-12-25",
+                        "tep":  "https://github.com/hoangceqt/qlda-cdt-releases/releases/download/v0.2.1/QLDA-NoiDung-2026.12.2.zip",
+                        "kichThuoc":  342948,
+                        "sha256":  "f34fce2672d75b1be704db131af384062853738fa1d94b4382643171018a654b",
+                        "dinhDangTep":  "1.1",
+                        "phienBanToiThieu":  "0.2.1"
+                    }
                 ],
-    "commit":  "5a38ef9cdd45e7e8f5d78321b419c4df79390fb0"
+    "commit":  "cdfdbf92afcbe6889fe09f7186a2405c47b0a605"
 }
